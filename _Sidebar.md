@@ -2,7 +2,7 @@
 
 **[Aantekeningen](https://github.com/uxtothemax/JS-bootcamp/wiki/Aantekeningen)**
 
-* [Lessen](https://github.com/uxtothemax/JS-bootcamp/wiki/Lessen)
+* [Werkgroepen](https://github.com/uxtothemax/JS-bootcamp/wiki/Werkgroepen)
   * [Lesdag 1](https://github.com/uxtothemax/JS-bootcamp/wiki/Lesdag-1)
   * [Lesdag 2](https://github.com/uxtothemax/JS-bootcamp/wiki/Lesdag-2)
   * [Lesdag 3](https://github.com/uxtothemax/JS-bootcamp/wiki/Lesdag-3)
