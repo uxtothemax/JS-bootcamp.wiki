@@ -1,5 +1,3 @@
-# Bronnen – dag 1
-
 ## Introduction to JavaScript
 ### [Eloquent JavaScript book – Intro (book)](https://eloquentjavascript.net/01_values.html)
 
