@@ -1,0 +1,1 @@
+Hier zijn mijn aantekeningen van de bronnen te lezen.
