@@ -1,0 +1,1 @@
+Hierin zijn al mijn aantekeningen van de werkrgoepen te lezen.
