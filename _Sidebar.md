@@ -9,4 +9,4 @@
   * [Dag 4](https://github.com/uxtothemax/JS-bootcamp/wiki/Dag-4)
 
 * [Opdrachten]()
-  * [Dag 1 t/m 4](https://github.com/uxtothemax/JS-bootcamp/wiki/Dag-1-4)
+  * [Dag 1, 2, 3, 4](https://github.com/uxtothemax/JS-bootcamp/wiki/Dag-1,-2,-3,-4)
