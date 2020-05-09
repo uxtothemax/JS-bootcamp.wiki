@@ -1,7 +1,3 @@
-JS Bootcamp | Bronnen - Dag 2 | Romy | 24/4/2020
-
-# Bronnen – dag 2
-
 ## Functions; parameters and arguments
 
 ### [The Coding Train - Function Basics (video)](https://www.youtube.com/watch?v=wRHAitGzBrg)
