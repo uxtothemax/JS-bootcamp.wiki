@@ -1,1 +1,1 @@
-Hierin zijn al mijn aantekeningen van de werkrgoepen te lezen.
+Hierin zijn al mijn aantekeningen van de werkgroepen te lezen.
