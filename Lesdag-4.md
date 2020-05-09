@@ -1,4 +1,4 @@
-JS Bootcamp | WG – dag 4 | Romy | Danny de Vries | 23/4/2020
+JS Bootcamp | WG – dag 4 | Romy | 23/4/2020
 
 # Dag 4
 
