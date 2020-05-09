@@ -1,9 +1,3 @@
-JS Bootcamp | WG – dag 4 | Romy | 23/4/2020
-
-# Dag 4
-
-##
-
 ## Higher-order functions
 
 Executing a function is called invoking, calling or applying it (aanroepen).
