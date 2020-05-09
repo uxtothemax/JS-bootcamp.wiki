@@ -1,9 +1,5 @@
 JS Bootcamp | WG – dag 5 | Romy | 24/4/2020
 
-# Dag 5
-
-##
-
 about:black
 
 console.log(window)
