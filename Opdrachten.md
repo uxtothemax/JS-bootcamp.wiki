@@ -1,0 +1,1 @@
+Hier zijn de opdrachten te lezen die ik lastig vond, met eventuele aantekeningen.
