@@ -1,0 +1,1 @@
+Hierin zijn al mijn aantekeningen van de JS bootcamp te lezen.
