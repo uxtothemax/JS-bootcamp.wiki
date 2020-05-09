@@ -1,7 +1,3 @@
-JS Bootcamp | Bronnen - dag 4 | Romy | 4/5/2020
-
-# Bronnen = dag 4
-
 ## Scope
 
 ### [Eloquent JavaScript - Binding and Scope (book)](https://eloquentjavascript.net/03_functions.html#h_XqQR5FlX+8)
