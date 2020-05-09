@@ -1,7 +1,3 @@
-JS Bootcamp | Bronnen - dag 3 | Romy | 4/5/2020
-
-# Bronnen – dag 3
-
 ## Objects and Arrays
 
 ### [The Coding Train - What is an array? (video)](https://www.youtube.com/watch?v=VIQoUghHSxU)
